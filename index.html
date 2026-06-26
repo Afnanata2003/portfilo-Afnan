@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Afnan Ata — UI/UX Designer Portfolio">
+  <title>Afnan Ata | UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Butterfly Cursor -->
+  <div class="butterfly-cursor" id="butterflyCursor" aria-hidden="true">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path class="wing wing-left" d="M32 28C24 18 8 12 8 24C8 32 16 36 32 32Z" fill="currentColor"/>
+      <path class="wing wing-right" d="M32 28C40 18 56 12 56 24C56 32 48 36 32 32Z" fill="currentColor"/>
+      <ellipse cx="32" cy="34" rx="3" ry="8" fill="currentColor" opacity="0.8"/>
+      <circle cx="32" cy="26" r="4" fill="currentColor"/>
+    </svg>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">Afnan<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="section home">
+      <div class="container home-grid">
+        <div class="home-content reveal-left">
+          <p class="home-greeting">Hello, I'm</p>
+          <h1 class="home-name">Afnan Ata</h1>
+          <h2 class="home-title">UI/UX Designer</h2>
+          <p class="home-bio">
+            I craft intuitive digital experiences that bridge the gap between user needs and beautiful design.
+            Passionate about creating interfaces that feel effortless, human, and purposeful — one pixel at a time.
+          </p>
+          <div class="home-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#" class="btn btn-outline" download>Download CV</a>
+          </div>
+        </div>
+        <div class="home-image reveal-right">
+          <div class="image-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <!-- <circle cx="6" cy="3" r="2"/> -->
+            </svg>
+            <img src="assets/me.jpeg">
+          </div>
+          <div class="home-decoration"></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <p>I didn't start as a designer. I started as a user who kept asking: 'Why does this feel so hard?'</p>
+            <p>That curiosity led me to UI/UX, where I discovered that great design isn't just about beautiful screens – it's about understanding people, their struggles, and their unspoken needs.</p>
+            <p>Over the years, I've worked on multiple projects across different industries, each one teaching me that every pixel has a purpose and every user has a story.</p>
+            <p>Today, I don't just design interfaces – I design experiences that feel intuitive, human, and effortless. And I'm still learning, still iterating, and still asking: 'How can this be better?'</p>
+          </div>
+          <div class="about-image reveal-right">
+            <div class="image-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+              <img src="assets/me.jpeg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">My Journey</h2>
+        </div>
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <h3>Obour Institute</h3>
+              <p class="timeline-subtitle">Graduate — Management Information Systems</p>
+              <div class="timeline-details">
+                <span class="badge badge-gold">Very Good with Honors</span>
+                <span class="badge">Graduation Project: Excellent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Work & Projects</h2>
+        </div>
+        <div class="experience-list">
+          <article class="exp-card reveal">
+            <div class="exp-year">Present</div>
+            <div class="exp-content">
+              <h3>ATEC Center</h3>
+              <p class="exp-role">Teaching & Courses</p>
+              <p>Delivering educational content and courses, sharing knowledge in technology and design with aspiring learners.</p>
+            </div>
+          </article>
+          <article class="exp-card reveal">
+            <div class="exp-year">2024</div>
+            <div class="exp-content">
+              <h3>Talent Hub</h3>
+              <p class="exp-role">Graduation Project — Flutter App</p>
+              <p>Built a full-featured mobile application using Flutter and Dart, connecting talent with opportunities.</p>
+            </div>
+          </article>
+          <article class="exp-card reveal">
+            <div class="exp-year">2023</div>
+            <div class="exp-content">
+              <h3>Web Development Project</h3>
+              <p class="exp-role">Frontend — HTML, CSS, JS</p>
+              <p>Designed and developed responsive web interfaces with modern frontend technologies and best practices.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">What I Work With</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon skill-dart">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.5L3 5v14l1.5 1.5h15L21 19V5l-1.5-1.5h-15zM12 18.5c-3.59 0-6.5-2.91-6.5-6.5S8.41 5.5 12 5.5s6.5 2.91 6.5 6.5-2.91 6.5-6.5 6.5z"/></svg>
+            </div>
+            <h3>Dart</h3>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon skill-flutter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.314 0L2.3 12 6 15.7 21.7 0H14.314zM6 15.7L2.3 19.4 6 23.1 9.7 19.4 6 15.7zM21.7 2.3l-2.828 2.828 2.828 2.828L24.528 5.128 21.7 2.3zM9.7 19.4L6 23.1h7.314L21.7 14.314 18.172 10.786 9.7 19.4z"/></svg>
+            </div>
+            <h3>Flutter</h3>
+            <span class="skill-exp">2 years</span>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon skill-figma">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 24c2.208 0 4-1.792 4-4v-4H8c-2.208 0-4 1.792-4 4s1.792 4 4 4zm0-12h4V8c0-2.208-1.792-4-4-4S4 5.792 4 8v4h4zm8-4c0 2.208 1.792 4 4 4s4-1.792 4-4-1.792-4-4-4-4 1.792-4 4zm-4 4h4c2.208 0 4-1.792 4-4s-1.792-4-4-4h-4v8zm0 4v4c0 2.208 1.792 4 4 4s4-1.792 4-4v-4h-4z"/></svg>
+            </div>
+            <h3>Figma</h3>
+            <span class="skill-exp">3 years</span>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon skill-canva">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path fill="var(--bg-primary)" d="M8 8h8v8H8z"/></svg>
+            </div>
+            <h3>Canva</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets/behance/01-mawthooq.png" alt="Mawthooq App cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>Mawthooq App</h3>
+              <p>Complete UI/UX design for a trust-based marketplace application with intuitive user flows.</p>
+              <a href="https://www.figma.com/proto/x2V4tjmTyrySnqBlGt1MFP/mawthooq" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets/behance/02-ecommerce-dashboard.png" alt="E-Commerce Dashboard cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>E-Commerce Dashboard</h3>
+              <p>Modern dashboard design with data visualization and streamlined navigation patterns.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets/behance/03-health-wellness.png" alt="Health & Wellness App cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>Health & Wellness App</h3>
+              <p>Mobile-first health tracking interface with calming aesthetics and accessible design.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets/behance/04-travel-booking.png" alt="Travel Booking Platform cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>Travel Booking Platform</h3>
+              <p>End-to-end booking experience with seamless search, filter, and reservation flows.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets//behance/05-finance-management.png" alt="Finance Management UI cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>Finance Management UI</h3>
+              <p>Clean financial dashboard with budgeting tools and expense tracking features.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets/behance//06-social-media.png" alt="Social Media Redesign cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>Social Media Redesign</h3>
+              <p>Conceptual redesign focusing on content discovery and user engagement patterns.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets//behance/07-learning-platform.png" alt="Learning Platform cover" loading="lazy">
+              <span class="project-type">Figma</span>
+            </div>
+            <div class="project-body">
+              <h3>Learning Platform</h3>
+              <p>Educational platform design with course management and progress tracking systems.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets//behance/08-talent-hub.png" alt="Talent Hub cover" loading="lazy">
+              <span class="project-type">Flutter</span>
+            </div>
+            <div class="project-body">
+              <h3>Talent Hub</h3>
+              <p>Graduation project — a Flutter app connecting talent with career opportunities.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets//behance/09-task-manager.png" alt="Task Manager App cover" loading="lazy">
+              <span class="project-type">Flutter</span>
+            </div>
+            <div class="project-body">
+              <h3>Task Manager App</h3>
+              <p>Productivity mobile app with task organization, reminders, and clean Material Design.</p>
+              <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-thumb project-mawthooq">
+              <img src="assets/behance//10-portfolio-website.png" alt="Portfolio Website cover" loading="lazy">
+              <span class="project-type">Website</span>
+            </div>
+            <div class="project-body">
+              <h3>Portfolio Website</h3>
+              <p>Responsive personal portfolio built with HTML, CSS, and JavaScript from scratch.</p>
+              <a href="#home" class="btn btn-sm">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section certificates">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certificates</span>
+          <h2 class="section-title">Achievements & Credentials</h2>
+        </div>
+      </div>
+      <div class="cert-carousel-wrapper reveal">
+        <div class="cert-carousel">
+          <div class="cert-track">
+            <div class="cert-item"><div class="cert-placeholder"> <img src="assets//certificate.jpeg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets//0963c202-6797-4537-8176-6c7c6ea0a157.jpg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets///7ee2435e-aaef-43d8-a913-2cc1c9e65108.jpg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets///c84f8b95-9102-4313-a92e-7d0eb0d9dc4e.jpg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets//e886099f-f22c-431f-8ef1-eae8c351bdf8.jpg"></div></div>
+            <!-- <div class="cert-item"><div class="cert-placeholder"><span>Mobile App Design</span></div></div> -->
+            <!-- Duplicate for seamless loop -->
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets//certificate.jpeg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets//0963c202-6797-4537-8176-6c7c6ea0a157.jpg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets///7ee2435e-aaef-43d8-a913-2cc1c9e65108.jpg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets///c84f8b95-9102-4313-a92e-7d0eb0d9dc4e.jpg"></div></div>
+            <div class="cert-item"><div class="cert-placeholder"><img src="assets//e886099f-f22c-431f-8ef1-eae8c351bdf8.jpg"></div>
+            <!-- <div class="cert-item"><div class="cert-placeholder"><span>Mobile App Design</span></div></div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback -->
+    <section id="feedback" class="section feedback">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Feedback</span>
+          <h2 class="section-title">What Clients Say</h2>
+        </div>
+        <div class="testimonial-slider reveal">
+          <button class="slider-btn slider-prev" id="testimonialPrev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card">
+              <div class="testimonial-avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"Amazing attention to detail and user experience. Afnan transformed our app into something users actually love."</p>
+              <h4 class="testimonial-name">Sarah Mitchell</h4>
+              <span class="testimonial-role">Product Manager</span>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"Very professional and creative designer. She understood our vision perfectly and delivered stunning results."</p>
+              <h4 class="testimonial-name">James Rodriguez</h4>
+              <span class="testimonial-role">Startup Founder</span>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-avatar">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              </div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"Delivered beyond expectations. The design system she created elevated our entire product experience."</p>
+              <h4 class="testimonial-name">Emily Chen</h4>
+              <span class="testimonial-role">Tech Lead</span>
+            </div>
+          </div>
+          <button class="slider-btn slider-next" id="testimonialNext" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div class="slider-dots" id="testimonialDots"></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Services</span>
+          <h2 class="section-title">What I Offer</h2>
+        </div>
+        <div class="services-slider reveal">
+          <button class="slider-btn slider-prev" id="servicesPrev" aria-label="Previous service">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="services-track-wrapper">
+            <div class="services-track" id="servicesTrack">
+              <div class="service-card">
+                <div class="service-icon animated-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>
+                  </svg>
+                </div>
+                <h3>Flutter Development</h3>
+                <p>Cross-platform mobile apps with beautiful UI, smooth animations, and native performance.</p>
+              </div>
+              <div class="service-card">
+                <div class="service-icon animated-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                  </svg>
+                </div>
+                <h3>UI/UX Design (Figma)</h3>
+                <p>User-centered design from wireframes to high-fidelity prototypes that delight users.</p>
+              </div>
+              <div class="service-card">
+                <div class="service-icon animated-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>
+                  </svg>
+                </div>
+                <h3>Canva Design</h3>
+                <p>Eye-catching social media graphics, presentations, and marketing materials.</p>
+              </div>
+              <div class="service-card">
+                <div class="service-icon animated-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </div>
+                <h3>GitHub Projects</h3>
+                <p>Version-controlled development with clean code, documentation, and collaborative workflows.</p>
+              </div>
+            </div>
+          </div>
+          <button class="slider-btn slider-next" id="servicesNext" aria-label="Next service">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media -->
+    <section id="social" class="section social">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Connect</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+        <div class="social-grid reveal">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 4.126 0 2.062 2.062 0 0 1-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://www.behance.net/afnanata1" target="_blank" rel="noopener" class="social-link" aria-label="Behance">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.684-1.762 2.576-3.726 2.576-2.902 0-4.902-2.308-4.902-5.412 0-3.282 2.076-5.412 5.016-5.412 2.954 0 4.854 2.096 4.854 5.352 0 .498-.054.924-.11 1.068h-7.032c.166 1.374 1.076 2.292 2.676 2.292 1.032 0 1.876-.498 2.208-1.428h2.998zm-5.016-3.282c.028-1.266-.886-2.292-2.292-2.292-1.404 0-2.374.97-2.566 2.292h4.858zM13.002 18.412V6.412h4.298v1.826h-4.298v3.088h3.934v1.826h-3.934v4.26h-4.298zm-11.318 0V6.412H8.46c2.676 0 4.298 1.54 4.298 3.826 0 2.566-1.952 4.174-4.624 4.174H1.684zm2.952-2.016h1.294c1.294 0 2.016-.664 2.016-2.016 0-1.294-.722-2.016-2.016-2.016H4.636v4.032z"/></svg>
+            <span>Behance</span>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.figma.com" target="_blank" rel="noopener" class="social-link" aria-label="Figma">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 24c2.208 0 4-1.792 4-4v-4H8c-2.208 0-4 1.792-4 4s1.792 4 4 4zm0-12h4V8c0-2.208-1.792-4-4-4S4 5.792 4 8v4h4zm8-4c0 2.208 1.792 4 4 4s4-1.792 4-4-1.792-4-4-4-4 1.792-4 4zm-4 4h4c2.208 0 4-1.792 4-4s-1.792-4-4-4h-4v8zm0 4v4c0 2.208 1.792 4 4 4s4-1.792 4-4v-4h-4z"/></svg>
+            <span>Figma</span>
+          </a>
+          <a href="mailto:afnan@example.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Afnan Ata</strong>. Crafted with passion & butterflies.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
